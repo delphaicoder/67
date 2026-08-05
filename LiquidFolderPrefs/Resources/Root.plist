@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>title</key>
+    <string>Liquid Folder</string>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>footerText</key>
+            <string>Bo vien trang mo va hieu ung kinh mo (liquid glass) cho folder o man hinh chinh. Can respring (khoi dong lai SpringBoard) sau khi doi cai dat.</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.yourname.liquidfolder</string>
+            <key>key</key>
+            <string>Enabled</string>
+            <key>label</key>
+            <string>Bat hieu ung</string>
+            <key>PostNotification</key>
+            <string>com.yourname.liquidfolder/prefschanged</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>footerText</key>
+            <string>Nhe: chi phu mot lop mau trong suot tinh, gan nhu khong ton RAM/GPU. Cao: dung hieu ung mo that (blur), dep hon nhung ton tai nguyen hon.</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSegmentCell</string>
+            <key>default</key>
+            <integer>1</integer>
+            <key>defaults</key>
+            <string>com.yourname.liquidfolder</string>
+            <key>key</key>
+            <string>Quality</string>
+            <key>label</key>
+            <string>Chat luong render</string>
+            <key>titles</key>
+            <array>
+                <string>Tat</string>
+                <string>Nhe</string>
+                <string>Cao</string>
+            </array>
+            <key>values</key>
+            <array>
+                <integer>0</integer>
+                <integer>1</integer>
+                <integer>2</integer>
+            </array>
+            <key>PostNotification</key>
+            <string>com.yourname.liquidfolder/prefschanged</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSButtonCell</string>
+            <key>label</key>
+            <string>Respring ngay</string>
+            <key>action</key>
+            <string>lf_respring</string>
+        </dict>
+    </array>
+</dict>
+</plist>

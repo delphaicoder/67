@@ -1,0 +1,12 @@
+Package: com.yourname.liquidfolder
+Name: Liquid Folder
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Bo vien trang mo va hieu ung "liquid glass" (kieu iOS 26) cho folder o man hinh chinh. Co the chinh chat luong render (Tat / Nhe / Cao) de toi uu hieu nang va RAM.
+Maintainer: YourName <you@example.com>
+Author: YourName <you@example.com>
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Homepage: https://example.com
+Icon: https://example.com/icon.png
+Tag: purpose::customization

@@ -1,0 +1,10 @@
+{
+    entry = {
+        action = {
+            bundle = "LiquidFolderPrefs";
+        };
+        cell = "PSLinkCell";
+        icon = "icon.png";
+        label = "Liquid Folder";
+    };
+}
