@@ -50,19 +50,19 @@ jobs:
           mv "$TMP"/ios-arm64e-clang-toolchain/* "$THEOS/toolchain/linux/iphone/"
           rm -rf linux-ios-arm64e-clang-toolchain.tar.lzma "$TMP"
 
-      - name: Install iOS SDK (15.5)
-        run: |
-          TMP=$(mktemp -d)
-          git clone -n --depth=1 --filter=tree:0 https://github.com/theos/sdks.git "$TMP/sdks"
-          cd "$TMP/sdks"
-          git sparse-checkout set --no-cone iPhoneOS15.5.sdk
-          git checkout
-          mkdir -p "$THEOS/sdks"
-          mv iPhoneOS15.5.sdk "$THEOS/sdks/"
-          # SDK cong dong kem theo thu muc C++ rieng, xung dot module voi libc++
-          # co san trong toolchain (loi "redefinition of module 'std'"). Xoa no di
-          # de trinh bien dich dung ban C++ cua toolchain thay vi cua SDK.
-          rm -rf "$THEOS/sdks/iPhoneOS15.5.sdk/usr/include/c++"
+      - name: Install iOS SDK (15.6)
+              run: |
+                        TMP=$(mktemp -d)
+                                  git clone -n --depth=1 --filter=tree:0 https://github.com/theos/sdks.git "$TMP/sdks"
+                                            cd "$TMP/sdks"
+                                                      git sparse-checkout set --no-cone iPhoneOS15.6.sdk
+                                                                git checkout
+                                                                          mkdir -p "$THEOS/sdks"
+                                                                                    mv iPhoneOS15.6.sdk "$THEOS/sdks/"
+                                                                                              # SDK cong dong kem theo thu muc C++ rieng, xung dot module voi libc++
+                                                                                                        # co san trong toolchain (loi "redefinition of module 'std'"). Xoa no di
+                                                                                                                  # de trinh bien dich dung ban C++ cua toolchain thay vi cua SDK.
+                                                                                                                            rm -rf "$THEOS/sdks/iPhoneOS15.6.sdk/usr/include/c++"
 
       - name: Build package
         run: |

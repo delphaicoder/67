@@ -1,5 +1,5 @@
 ARCHS = arm64 arm64e
-TARGET := iphone:clang:15.5:15.0
+TARGET := iphone:clang:15.6:15.0
 
 # Neu ban build cho jailbreak "rootless" (Dopamine, palera1n...), chay lenh build voi:
 #   make package THEOS_PACKAGE_SCHEME=rootless FINALPACKAGE=1
